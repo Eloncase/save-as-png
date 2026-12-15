@@ -4,6 +4,12 @@
     "version": "1.1",
     "description": "Allows you to download any image as png",
     "homepage_url": "https://github.com/Eloncase/save-as-png",
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "{009ab0a9-a329-42de-aee5-58929f250ef2}",
+            "strict_min_version": "63.0"
+        }
+    },
     "icons": {
         "16": "icons/16.png",
         "32": "icons/32.png",
