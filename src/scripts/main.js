@@ -3,9 +3,6 @@ browser.menus.create(
         id: "save-as-png",
         title: "Save as PNG",
         contexts: ["image"],
-        icons: {
-            64: "icons/64.png",
-        },
     }
 );
 
