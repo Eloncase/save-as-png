@@ -22,6 +22,10 @@ With `web-ext` installed, run this command from the repository root to build a Z
 web-ext build --source-dir src
 ```
 
+## GitHub releases
+
+Pushing a tag that matches the version in `src/manifest.json`, such as `v1.1`, creates a GitHub release with a ZIP of the extension and the notes from the matching changelog entry.
+
 ## Changelog and license
 
 - [Changelog](CHANGELOG.md)
